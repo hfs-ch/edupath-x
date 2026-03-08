@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-edux-bg text-slate-50 font-sans antialiased;
+}
+
+.glass-panel {
+  @apply bg-edux-panel backdrop-blur-xl border border-slate-800/80 rounded-3xl shadow-glow-soft;
+}
+
+.panel-header {
+  @apply flex items-center justify-between mb-4;
+}
+
+.panel-title {
+  @apply font-display text-sm tracking-[0.18em] uppercase text-slate-400;
+}
+
+.badge-pill {
+  @apply inline-flex items-center rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-xs font-medium text-slate-300;
+}
+
+/* Responsive: safe area and min height for dashboard */
+@supports (min-height: 100dvh) {
+  .min-h-dashboard {
+    min-height: 100dvh;
+  }
+}
+@media (min-width: 768px) {
+  .glass-panel {
+    @apply rounded-3xl;
+  }
+}
+
